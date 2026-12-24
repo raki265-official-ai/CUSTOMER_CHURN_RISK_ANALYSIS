@@ -233,8 +233,7 @@ The project uses a synthetic customer subscription dataset containing 1,000 cust
 ├── 📂 PowerBI
 │   └── 📊 ChurnDashboard.pbix
 │
-├── 📂 Docs
-│   └── 📄 ChurnSummary.txt
+├── 📂 CUSTOMER_CHURN_CASE_STUDY
 │
 └── 📝 README.md
 ```
@@ -535,7 +534,7 @@ The interactive Power BI report features a premium dark theme, red accents, KPI 
 ### 🖥️ Page 1 — Customer Churn Overview
 
 <p align="center">
-  <img src="Assets/Overview.png" alt="Customer Churn Risk Analysis Overview Dashboard" width="100%">
+  <img src="ASSETS/Overview.png" alt="Customer Churn Risk Analysis Overview Dashboard" width="100%">
 </p>
 
 ### ✨ Dashboard Features
@@ -558,7 +557,7 @@ The interactive Power BI report features a premium dark theme, red accents, KPI 
 ### 🖥️ Page 2 — Customer Churn Information
 
 <p align="center">
-  <img src="Assets/Customer_Churn_Info.png" alt="Customer Churn Information Dashboard" width="100%">
+  <img src="ASSETS/Customer_Churn_Info.png" alt="Customer Churn Information Dashboard" width="100%">
 </p>
 
 ### ✨ Dashboard Features
