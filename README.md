@@ -233,7 +233,7 @@ The project uses a synthetic customer subscription dataset containing 1,000 cust
 ├── 📂 PowerBI
 │   └── 📊 ChurnDashboard.pbix
 │
-├── 📂 CUSTOMER_CHURN_CASE_STUDY
+├── 📂 CUSTOMER_CHURN_CASE_STUDY.pdf
 │
 └── 📝 README.md
 ```
