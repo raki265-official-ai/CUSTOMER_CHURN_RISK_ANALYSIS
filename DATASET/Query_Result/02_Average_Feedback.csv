@@ -1,0 +1,7 @@
+SubscriptionType,Gender,Customers,AvgFeedbackScore
+Basic,Female,240,3.39
+Basic,Male,201,3.23
+Premium,Female,107,3.73
+Premium,Male,86,3.52
+Standard,Female,199,3.63
+Standard,Male,167,3.36

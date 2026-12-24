@@ -1,0 +1,11 @@
+CustomerID,Name,SubscriptionType,SubscriptionDate,IsChurned,DaysSinceSignup
+403,Ritu Patel,Standard,2025-01-01,0,713
+294,Rahul Trivedi,Standard,2025-01-02,1,712
+824,Nisha Jadeja,Standard,2025-01-02,0,712
+79,Nikhil Trivedi,Basic,2025-01-03,1,711
+829,Khushi Menon,Standard,2025-01-03,0,711
+225,Om Kotak,Basic,2025-01-04,0,710
+760,Janvi Nair,Standard,2025-01-05,0,709
+911,Arjun Gohil,Premium,2025-01-05,1,709
+792,Mitul Singh,Standard,2025-01-07,1,707
+854,Riya Kotak,Basic,2025-01-07,1,707
